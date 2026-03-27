@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Codee\\E-Lib\\backend\\ELib.API.csproj": {}
+    "D:\\Codee\\E-Lib\\Backend\\ELib.API.csproj": {}
   },
   "projects": {
-    "D:\\Codee\\E-Lib\\backend\\ELib.API.csproj": {
+    "D:\\Codee\\E-Lib\\Backend\\ELib.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codee\\E-Lib\\backend\\ELib.API.csproj",
+        "projectUniqueName": "D:\\Codee\\E-Lib\\Backend\\ELib.API.csproj",
         "projectName": "ELib.API",
-        "projectPath": "D:\\Codee\\E-Lib\\backend\\ELib.API.csproj",
+        "projectPath": "D:\\Codee\\E-Lib\\Backend\\ELib.API.csproj",
         "packagesPath": "C:\\Users\\kota_\\.nuget\\packages\\",
-        "outputPath": "D:\\Codee\\E-Lib\\backend\\obj\\",
+        "outputPath": "D:\\Codee\\E-Lib\\Backend\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\kota_\\AppData\\Roaming\\NuGet\\NuGet.Config"

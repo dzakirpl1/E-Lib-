@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ELib.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2704711857e0b43353c1548aa426a528d1aa875f")]
 [assembly: System.Reflection.AssemblyProductAttribute("ELib.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ELib.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
